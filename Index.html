@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name | Financial Data Analyst Portfolio</title>
+    <style>
+        :root {
+            --bg: #0f172a;
+            --card: #1e293b;
+            --text: #f8fafc;
+            --muted: #94a3b8;
+            --accent: #38bdf8;
+            --border: #334155;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        body { background-color: var(--bg); color: var(--text); line-height: 1.6; padding: 2rem 1rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        
+        /* Header */
+        header { text-align: center; padding: 3rem 0; border-bottom: 1px solid var(--border); margin-bottom: 3rem; }
+        header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+        header p { color: var(--muted); font-size: 1.1rem; max-width: 600px; margin: 0 auto 1.5rem; }
+        .links a { color: var(--accent); text-decoration: none; margin: 0 0.75rem; font-weight: 600; }
+        .links a:hover { text-decoration: underline; }
+
+        /* Project Card */
+        .project { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 2rem; margin-bottom: 2.5rem; }
+        .tags { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: wrap; }
+        .tag { background: rgba(56, 189, 248, 0.15); color: var(--accent); padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.85rem; font-weight: 600; }
+        .project h2 { font-size: 1.75rem; margin-bottom: 0.75rem; }
+        .summary { color: var(--muted); margin-bottom: 1.5rem; }
+        
+        /* KPI Highlights */
+        .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
+        .metric-box { background: var(--bg); padding: 1rem; border-radius: 8px; border: 1px solid var(--border); }
+        .metric-box strong { display: block; color: var(--accent); font-size: 1.25rem; }
+        .metric-box span { font-size: 0.9rem; color: var(--muted); }
+
+        /* Embed Container */
+        .embed-wrapper { position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 1.5rem; background: #000; }
+        .embed-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+
+        /* Buttons */
+        .btn-group { display: flex; gap: 1rem; flex-wrap: wrap; }
+        .btn { display: inline-block; padding: 0.6rem 1.25rem; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.95rem; transition: opacity 0.2s; }
+        .btn-primary { background: var(--accent); color: #0f172a; }
+        .btn-secondary { background: transparent; color: var(--text); border: 1px solid var(--border); }
+        .btn:hover { opacity: 0.85; }
+
+        footer { text-align: center; color: var(--muted); font-size: 0.9rem; margin-top: 4rem; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Hero / Bio Section -->
+    <header>
+        <h1>Your Name</h1>
+        <p>Financial Data Analyst specializing in SQL data modeling, DAX, and interactive Power BI reporting.</p>
+        <div class="links">
+            <a href="https://github.com" target="_blank">GitHub</a>
+            <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+            <a href="mailto:you@example.com">Email</a>
+        </div>
+    </header>
+
+    <!-- Featured Project -->
+    <section class="project">
+        <div class="tags">
+            <span class="tag">SQL (PostgreSQL)</span>
+            <span class="tag">Power BI</span>
+            <span class="tag">DAX</span>
+            <span class="tag">Credit Risk</span>
+        </div>
+        <h2>Automated Credit Risk & Loan Default Analysis</h2>
+        <p class="summary">
+            Built an end-to-end credit risk analytics pipeline processing 100K+ historical loan records to identify high-risk borrower profiles, calculate vintage cohort default rates, and model expected portfolio losses.
+        </p>
+
+        <div class="metrics">
+            <div class="metric-box">
+                <strong>14.2% Default Rate</strong>
+                <span>Identified in >35% DTI segment</span>
+            </div>
+            <div class="metric-box">
+                <strong>Star Schema</strong>
+                <span>5 dimension & 2 fact tables in SQL</span>
+            </div>
+            <div class="metric-box">
+                <strong>Dynamic DAX</strong>
+                <span>Expected Loss (PD × LGD × EAD)</span>
+            </div>
+        </div>
+
+        <!-- Replace the src URL below with your NovyPro Power BI Embed Link -->
+        <div class="embed-wrapper">
+            <iframe title="Credit Risk Dashboard" src="https://novypro.com" allowfullscreen="true"></iframe>
+        </div>
+
+        <div class="btn-group">
+            <a href="https://github.com" class="btn btn-primary" target="_blank">View SQL Queries & Schema</a>
+            <a href="https://novypro.com" class="btn btn-secondary" target="_blank">Open Fullscreen Report</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Your Name • Hosted on GitHub Pages</p>
+    </footer>
+</div>
+
+</body>
+</html>
